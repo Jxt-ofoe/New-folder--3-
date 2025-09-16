@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beauty Salon</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #fce4ec, #fff3e0);
+    }
+    header {
+      background: #880e4f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #880e4f;
+    }
+    .service {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+      background: white;
+    }
+    .options {
+      display: none;
+      margin-top: 15px;
+    }
+    .option {
+      margin-bottom: 20px;
+    }
+    .option img {
+      width: 180px;
+      height: 180px;
+      border-radius: 10px;
+      margin: 5px;
+      object-fit: cover;
+    }
+    button {
+      background: #880e4f;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 10px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover {
+      background: #ad1457;
+    }
+    form {
+      max-width: 500px;
+      margin: 0 auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #880e4f;
+      color: white;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Beauty Salon</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#booking">Book Now</a>
+    </nav>
+  </header>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>Our Services</h2>
+
+    <!-- Braiding -->
+    <div class="service">
+      <h3>Braiding</h3>
+      <button onclick="toggleOptions('braiding')">View Options</button>
+      <div id="braiding" class="options">
+        <div class="option">
+          <h4>Cornrows</h4>
+          <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157" alt="Cornrows">
+          <img src="https://images.unsplash.com/photo-1599351431302-69c4096555bd" alt="Cornrows">
+          <img src="https://images.unsplash.com/photo-1559599101-bc6a2d1b6a36" alt="Cornrows">
+          <br>
+          <button onclick="selectService('Cornrows')">Select</button>
+        </div>
+        <div class="option">
+          <h4>Box Braids</h4>
+          <img src="https://images.unsplash.com/photo-1604079624215-06f3be31d5d2" alt="Box Braids">
+          <img src="https://images.unsplash.com/photo-1603252109444-6f9fc6e17b0e" alt="Box Braids">
+          <img src="https://images.unsplash.com/photo-1603252109705-3c275c1c9c86" alt="Box Braids">
+          <br>
+          <button onclick="selectService('Box Braids')">Select</button>
+        </div>
+        <div class="option">
+          <h4>Twists</h4>
+          <img src="https://images.unsplash.com/photo-1589983846997-47e02bb26ecf" alt="Twists">
+          <img src="https://images.unsplash.com/photo-1598514982411-40863c19e781" alt="Twists">
+          <img src="https://images.unsplash.com/photo-1603252109151-56bba1125442" alt="Twists">
+          <br>
+          <button onclick="selectService('Twists')">Select</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Nails -->
+    <div class="service">
+      <h3>Nails</h3>
+      <button onclick="toggleOptions('nails')">View Options</button>
+      <div id="nails" class="options">
+        <div class="option">
+          <h4>Acrylic</h4>
+          <img src="https://images.pexels.com/photos/853427/pexels-photo-853427.jpeg" alt="Acrylic Nails">
+          <img src="https://images.pexels.com/photos/713149/pexels-photo-713149.jpeg" alt="Acrylic Nails">
+          <img src="https://images.pexels.com/photos/835046/pexels-photo-835046.jpeg" alt="Acrylic Nails">
+          <br>
+          <button onclick="selectService('Acrylic Nails')">Select</button>
+        </div>
+        <div class="option">
+          <h4>Gel Nails</h4>
+          <img src="https://images.pexels.com/photos/3997376/pexels-photo-3997376.jpeg" alt="Gel Nails">
+          <img src="https://images.pexels.com/photos/2036646/pexels-photo-2036646.jpeg" alt="Gel Nails">
+          <img src="https://images.pexels.com/photos/4152513/pexels-photo-4152513.jpeg" alt="Gel Nails">
+          <br>
+          <button onclick="selectService('Gel Nails')">Select</button>
+        </div>
+        <div class="option">
+          <h4>French Tips</h4>
+          <img src="https://images.pexels.com/photos/5938438/pexels-photo-5938438.jpeg" alt="French Tips">
+          <img src="https://images.pexels.com/photos/6341586/pexels-photo-6341586.jpeg" alt="French Tips">
+          <img src="https://images.pexels.com/photos/5938436/pexels-photo-5938436.jpeg" alt="French Tips">
+          <br>
+          <button onclick="selectService('French Tips')">Select</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Women's Beauty -->
+    <div class="service">
+      <h3>Women's Beauty</h3>
+      <button onclick="toggleOptions('women')">View Options</button>
+      <div id="women" class="options">
+        <div class="option">
+          <h4>Makeup</h4>
+          <img src="https://images.unsplash.com/photo-1604014237800-7f1b02d06036" alt="Makeup">
+          <img src="https://images.unsplash.com/photo-1589983846609-9b6bca7e52d3" alt="Makeup">
+          <img src="https://images.unsplash.com/photo-1598514982187-4b1bdfdd3ec6" alt="Makeup">
+          <br>
+          <button onclick="selectService('Makeup')">Select</button>
+        </div>
+        <div class="option">
+          <h4>Lashes</h4>
+          <img src="https://images.unsplash.com/photo-1603252109594-d18d78c1e16d" alt="Lashes">
+          <img src="https://images.unsplash.com/photo-1603252109313-3e57a20d0bb5" alt="Lashes">
+          <img src="https://images.unsplash.com/photo-1603252109339-6c8f58c2c3e4" alt="Lashes">
+          <br>
+          <button onclick="selectService('Lashes')">Select</button>
+        </div>
+        <div class="option">
+          <h4>Hair Styling</h4>
+          <img src="https://images.unsplash.com/photo-1604079624195-16fae79c7c57" alt="Hair Styling">
+          <img src="https://images.unsplash.com/photo-1603252109329-144b8cf93f4e" alt="Hair Styling">
+          <img src="https://images.unsplash.com/photo-1603252109343-07d89f5cb918" alt="Hair Styling">
+          <br>
+          <button onclick="selectService('Hair Styling')">Select</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Men's Grooming -->
+    <div class="service">
+      <h3>Men's Grooming</h3>
+      <button onclick="toggleOptions('men')">View Options</button>
+      <div id="men" class="options">
+        <div class="option">
+          <h4>Haircut</h4>
+          <img src="https://images.unsplash.com/photo-1604079624258-58eae0c2f651" alt="Haircut">
+          <img src="https://images.unsplash.com/photo-1604079624206-bc93db8f22f7" alt="Haircut">
+          <img src="https://images.unsplash.com/photo-1604079624191-d854fbcdd99e" alt="Haircut">
+          <br>
+          <button onclick="selectService('Haircut')">Select</button>
+        </div>
+        <div class="option">
+          <h4>Beard Styling</h4>
+          <img src="https://images.unsplash.com/photo-1604079624266-7910ec14d9b0" alt="Beard Styling">
+          <img src="https://images.unsplash.com/photo-1604079624202-d3d7ad2d3f75" alt="Beard Styling">
+          <img src="https://images.unsplash.com/photo-1604079624193-7b93f7a3da1b" alt="Beard Styling">
+          <br>
+          <button onclick="selectService('Beard Styling')">Select</button>
+        </div>
+        <div class="option">
+          <h4>Men's Braids</h4>
+          <img src="https://images.unsplash.com/photo-1598514982071-8db3689464d1" alt="Men's Braids">
+          <img src="https://images.unsplash.com/photo-1603252109132-9e5acb1c95c3" alt="Men's Braids">
+          <img src="https://images.unsplash.com/photo-1603252109185-621f2e8f4a9e" alt="Men's Braids">
+          <br>
+          <button onclick="selectService('Men\'s Braids')">Select</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section id="booking">
+    <h2>Book an Appointment</h2>
+    <form id="bookingForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="tel" id="phone" placeholder="Your Phone" required>
+      <input type="text" id="service" placeholder="Selected Service" required>
+      <input type="date" id="date" required>
+      <input type="time" id="time" required>
+      <textarea id="notes" placeholder="Extra Notes"></textarea>
+      <button type="submit">Book Appointment</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Beauty Salon | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function toggleOptions(id) {
+      let section = document.getElementById(id);
+      section.style.display = section.style.display === "block" ? "none" : "block";
+    }
+
+    function selectService(service) {
+      document.getElementById("service").value = service;
+      window.scrollTo({ top: document.getElementById("booking").offsetTop, behavior: "smooth" });
+    }
+
+    document.getElementById("bookingForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      let name = document.getElementById("name").value;
+      let phone = document.getElementById("phone").value;
+      let service = document.getElementById("service").value;
+      let date = document.getElementById("date").value;
+      let time = document.getElementById("time").value;
+      let notes = document.getElementById("notes").value;
+
+      let message = 'Hello, my name is ${name}. I would like to book ${service} on ${date} at ${time}. My phone is ${phone}. Notes: ${notes}';
+
+      let whatsappNumber = "233530153065"; // ✅ your salon number
+      let url = 'https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}';
+
+      window.open(url, "_blank");
+    });
+  </script>
+</body>
+</html>
